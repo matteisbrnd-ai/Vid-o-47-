@@ -120,6 +120,8 @@ Beat ids `q` (question) and `share` (« Envoie-la à quelqu'un qui pense être m
 
 23. **Creator, 2026-11-16: « on capte pas assez l'attention, il faut qu'on comprenne directement »** (about the week's hooks « 3 étiquettes… toutes fausses / et 1 seule pièce », « la mer monte… un barreau de trop »). New hook rule for riddles: **the hook IS the riddle in one breath** — the data + the question, said and written from 0.0 s (« Deux barreaux sous l'eau. La mer monte d'1,50 m… combien sous l'eau, après ? »), never an abstract teaser. Frame 0 = hook card (2–3 short lines, question in red) + a **schéma polaroid of the problem in the middle of the screen** (`hookPic`: ladder with the 2 rungs circled and the +1,50 m arrow, 3 sacks with crossed-out labels, 10 🔴 + 10 🔵 around the bag, coin grid…) + 47's face below. Test: a muted viewer must be able to answer from frame 0 alone. Creator's follow-up (same day): only « l'ours » was clear → even simpler: ONE sentence (« Toutes ses fenêtres donnent au SUD. L'ours est de quelle couleur ? »), a 2-line card, one big drawing. The 4 others (jetons, échelle, étiquettes, pièces) were judged unclear: hold them. References: episodes/l-echelle, les-etiquettes, l-ours, les-jetons, les-pieces (version 2).
 
+**⛔ 2026-12-07 : le créateur arrête les énigmes (« arrête les énigmes, je le fais plus »).** Les 5 énigmes de la semaine du 07/12 (la-course, les-pilules, le-faux-billet, le-commissaire, les-soeurs) ne sont pas programmées. La tâche planifiée du lundi est désactivée.
+
 ## Publishing (Metricool → TikTok)
 
 - Metricool brand **blogId 7916684**, timezone Europe/Paris, network `tiktok`.
